@@ -1,8 +1,9 @@
 # Solana 1H Momentum Rotation Top-3
 
-[![make.fun](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-00ada55c.svg)](https://make.fun/c/u-bryanphan-solana-1h-bar-paper-00ada55c)
-[![rank](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-00ada55c/shincanx/sol1h-momentum-e2-o04klo/rank.svg)](https://make.fun/c/u-bryanphan-solana-1h-bar-paper-00ada55c)
-[![reward](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-00ada55c/shincanx/sol1h-momentum-e2-o04klo/reward.svg)](https://make.fun/c/u-bryanphan-solana-1h-bar-paper-00ada55c)
+[![make.fun · u-bryanphan-solana-1h-bar-paper-00ada55c](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-00ada55c.svg)](https://make.fun/bounty/u-bryanphan-solana-1h-bar-paper-00ada55c?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-solana-1h-bar-paper-00ada55c)
+[![rank](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-00ada55c/shincanx/sol1h-momentum-e2-o04klo/rank.svg)](https://make.fun/bounty/u-bryanphan-solana-1h-bar-paper-00ada55c/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-solana-1h-bar-paper-00ada55c)
+[![reward](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-00ada55c/shincanx/sol1h-momentum-e2-o04klo/reward.svg)](https://make.fun/bounty/u-bryanphan-solana-1h-bar-paper-00ada55c?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-solana-1h-bar-paper-00ada55c)
+
 
 Entry for the make.fun bounty [Solana 1H Bar Paper Sprint (Dec 26)](https://make.fun/c/u-bryanphan-solana-1h-bar-paper-00ada55c): a deterministic paper-trading bot on hourly Solana-ecosystem bars (`solana-bars-1h`, `bars-forward-72h`, ranked by `net_pnl`).
 
